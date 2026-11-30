@@ -66,7 +66,7 @@
 
 <details><summary>2023年：Typst公开发布版本；中文社区启动翻译</summary>
 
-1. 🟢[Typst v0.1.0](https://typst.app/docs/changelog/0.5.0/)于2023-04-04发布，此前数月还有多个早期版本
+1. 🟢[Typst v0.1.0](https://typst.app/docs/changelog/0.1.0/)于2023-04-04发布，此前数月还有多个早期版本
 
 2. 🟢[Typst v0.5.0](https://typst.app/docs/changelog/0.5.0/)于2023-06-09发布
 
@@ -104,7 +104,7 @@
 
 7. 🗻日文社区[2024-08-26创建#54](https://github.com/typst-jp/docs/issues/54)，注意到Typst官方在[#3425](https://github.com/typst/typst/pull/3425#issuecomment-1954341630)对网站前端的意见，准备另外开发，避免许可争议
 
-8. 🐼中文社区[2024-10–08 `509040e`](https://github.com/typst-doc-cn/typst-doc-cn.github.io/commit/509040efe27b40a81ee0136ff59b71b4bad92986)：提示「本教程存在过时问题，更详细教程请阅读[小蓝书](https://typst-doc-cn.github.io/tutorial/)和[Typst中文社区导航FAQ](https://typst-doc-cn.github.io/guide/)」
+8. 🐼中文社区[2024-10-08 `509040e`](https://github.com/typst-doc-cn/typst-doc-cn.github.io/commit/509040efe27b40a81ee0136ff59b71b4bad92986)：提示「本教程存在过时问题，更详细教程请阅读[小蓝书](https://typst-doc-cn.github.io/tutorial/)和[Typst中文社区导航FAQ](https://typst-doc-cn.github.io/guide/)」
 
 9. 🟢[Typst v0.12.0](https://typst.app/docs/changelog/0.12.0/)于2024-10-18发布
 
@@ -116,11 +116,11 @@
 
 1. 🟢[Typst v0.13.0](https://typst.app/docs/changelog/0.13.0/)于2025-02-19发布
 
-2. 🗻日文社区[2025-03-29 `027451a` (#109)](https://github.com/typst-jp/docs/commit/027451a05cb2d99f45411a28d3939d629114f9e6)：合并上游，更新到Typst v0.13.0
+2. 🐼中文社区[2025-03-02 `6eb7325`](https://github.com/typst-doc-cn/typst-doc-cn.github.io/commit/6eb732587f4faf35291973cac798ef52ff81565d)：该仓库最后一次更新，删除《中文用户指南》中已迁移到[中文社区导航](https://typst-doc-cn.github.io/guide/)的内容。
 
-3. 🐼中文社区[2025-03-02 `6eb7325`](https://github.com/typst-doc-cn/typst-doc-cn.github.io/commit/6eb732587f4faf35291973cac798ef52ff81565d)：该仓库最后一次更新，删除《中文用户指南》中已迁移到[中文社区导航](https://typst-doc-cn.github.io/guide/)的内容。
+3. 🟢[Typst v0.13.1](https://typst.app/docs/changelog/0.13.1/)于2025-03-07发布
 
-4. 🟢[Typst v0.13.1](https://typst.app/docs/changelog/0.13.1/)于2025-03-07发布
+4. 🗻日文社区[2025-03-29 `027451a` (#109)](https://github.com/typst-jp/docs/commit/027451a05cb2d99f45411a28d3939d629114f9e6)：合并上游，更新到Typst v0.13.0
 
 5. 🗻日文社区[2025-04-01 `5c056b7` (#111)](https://github.com/typst-jp/docs/commit/5c056b7f890784c3bf0677f85d33673d244b0e0a)：合并上游，更新到Typst v0.13.1
 
